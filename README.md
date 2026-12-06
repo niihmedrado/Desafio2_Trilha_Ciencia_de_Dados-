@@ -23,10 +23,16 @@ Investigue uma pergunta com Python
 
 ## Arquivos
 
-Desafio2_Censo.ipynb: notebook com a análise, tabelas e gráficos.
+`Desafio2_Censo.ipynb`: notebook com a análise, tabelas e gráficos.
 
-dados/Censo.csv: base de dados original.
+`dados/Censo.csv`: base de dados original.
 
-dados/Censo_Tratado.csv: base de dados após limpeza e tratamento.
+`dados/Censo_Tratado.csv`: base de dados após limpeza e tratamento.
 
-requirements.txt: bibliotecas necessárias para executar o notebook.
+`requirements.txt`: bibliotecas necessárias para executar o notebook.
+
+## Como rodar
+
+Só para visualizar
+
+Clique em `Desafio2_Censo.ipynb` aqui no GitHub. O notebook será exibido com as células de código, tabelas e gráficos.
