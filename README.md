@@ -5,8 +5,6 @@ Investigue uma pergunta com Python
 ## Equipe
 
 - Nívea
-- Natalia
-- Elyelson
 
 ## Perguntas
 
