@@ -4,7 +4,7 @@ Investigue uma pergunta com Python
 > Análise desenvolvida com dados reais de escolas públicas de São Luís-MA, referentes ao ano de 2025. As informações foram reunidas a partir de fontes públicas relacionadas à educação, incluindo dados do Censo Escolar e indicadores educacionais.
 ## Equipe
 
-- Nívea
+- Nívea Prates Medrado
 
 ## Perguntas
 
@@ -13,7 +13,7 @@ Investigue uma pergunta com Python
 3. Existe diferença significativa no IDEB entre escolas municipais e estaduais? E entre escolas urbanas e rurais?
 4. Existe associação entre o IDEB e o número de matrículas?
 
- ## Principais conclusões
+## Principais conclusões
 
 - 153 das 323 escolas (47,4%) oferecem mais de uma etapa de ensino.
 - As dez escolas com menores IDEBs apresentaram resultados entre 3,0 e 3,5.
@@ -21,7 +21,7 @@ Investigue uma pergunta com Python
 - Não foi identificada diferença estatisticamente significativa entre escolas urbanas e rurais.
 - Foi encontrada uma associação positiva fraca entre o número de matrículas e o IDEB.
 
-  ## Arquivos
+## Arquivos
 
 Desafio2_Censo.ipynb: notebook com a análise, tabelas e gráficos.
 
