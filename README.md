@@ -36,3 +36,27 @@ Investigue uma pergunta com Python
 Só para visualizar
 
 Clique em `Desafio2_Censo.ipynb` aqui no GitHub. O notebook será exibido com as células de código, tabelas e gráficos.
+
+
+## No seu computador
+
+É necessário ter Python instalado.
+
+1. Baixe o repositório pelo botão Code → Download ZIP ou utilize:
+
+git clone https://github.com/niihmedrado/Desafio2_Trilha_Ciencia_de_Dados-.git
+
+2. Abra o terminal na pasta do projeto.
+
+3. Instale as bibliotecas:
+
+pip install -r requirements.txt
+
+4. Abra o Jupyter:
+
+python -m jupyter lab
+
+5. Abra Desafio2_Censo.ipynb e execute as células.
+
+
+ O notebook deve permanecer na pasta principal do projeto, junto à pasta dados/, para que os caminhos dos arquivos sejam encontrados corretamente.
