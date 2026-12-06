@@ -20,3 +20,13 @@ Investigue uma pergunta com Python
 - As escolas municipais apresentaram média de IDEB superior às estaduais, com diferença estatisticamente significativa.
 - Não foi identificada diferença estatisticamente significativa entre escolas urbanas e rurais.
 - Foi encontrada uma associação positiva fraca entre o número de matrículas e o IDEB.
+
+  ## Arquivos
+
+Desafio2_Censo.ipynb: notebook com a análise, tabelas e gráficos.
+
+dados/Censo.csv: base de dados original.
+
+dados/Censo_Tratado.csv: base de dados após limpeza e tratamento.
+
+requirements.txt: bibliotecas necessárias para executar o notebook.
